@@ -540,3 +540,12 @@ footer {
     background: url("./img/photoGallery/S__4063234.jpg") 5% 30% / cover no-repeat;
   }
 }
+
+/* Visitor map: scale down with the viewport instead of overflowing on phones */
+.visitor-map-img {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin: 0 auto;
+}
